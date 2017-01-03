@@ -1,0 +1,1 @@
+If you find an issue with the API reference, please feel free to log an issue and we will get it sorted as soon as possible!
